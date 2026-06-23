@@ -43,3 +43,7 @@ data/figures/staircase_3d/*.html
 
 # Auto-memory directory (Claude Code)
 memory/
+
+# --- Active-learning presentation videos (generated, large, regeneratable) ---
+active_learning_videos/*
+!active_learning_videos/animate_convergence.py

@@ -6,12 +6,11 @@ Companion code and data for the paper:
 > Repairs under Compression**
 > Giannis Stamatelatos, Emilien Billaudeau, Maëlle Sergolle, Thomas Balutch,
 > Vassilis Kostopoulos, Theodoros Loutas, Spyridon Psarras.
-> *Composites Part A: Applied Science and Manufacturing* — **currently under
-> peer review.**
+> *Composites Part A: Applied Science and Manufacturing*, 210, 110099 (2026).
+> [doi:10.1016/j.compositesa.2026.110099](https://doi.org/10.1016/j.compositesa.2026.110099)
 
-> **Note**: The manuscript PDF is not distributed in this repository while the
-> paper is under review. A link to the published version, together with the
-> final DOI, will be added once the article is accepted.
+> **Note**: The manuscript PDF is not distributed in this repository. The
+> published version is available at the DOI above.
 
 ---
 
@@ -137,13 +136,21 @@ manuscript's Data Availability section.
 
 ## Citation
 
-The paper is currently under peer review at *Composites Part A: Applied
-Science and Manufacturing*. Citation details, including the DOI, will be
-added here once the article is accepted. In the meantime, if you wish to
-reference this work, please contact the corresponding author.
+If you use this code or data, please cite the paper:
 
-A `CITATION.cff` file is provided as a placeholder and will be updated upon
-publication.
+```bibtex
+@article{Stamatelatos2026,
+  title   = {Deep Kernel Bayesian Optimization for the design of stepped composite repairs under compression},
+  author  = {Stamatelatos, Giannis and Billaudeau, Emilien and Sergolle, Ma{\"e}lle and Balutch, Thomas and Kostopoulos, Vassilis and Loutas, Theodoros and Psarras, Spyridon},
+  journal = {Composites Part A: Applied Science and Manufacturing},
+  volume  = {210},
+  pages   = {110099},
+  year    = {2026},
+  doi     = {10.1016/j.compositesa.2026.110099}
+}
+```
+
+A `CITATION.cff` file with the author details is also provided.
 
 ## License
 
